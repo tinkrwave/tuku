@@ -1,4 +1,4 @@
-# Part 1 — USB Type-C Eyes (Blink, Sleep & Shake)
+# Tuku — Part 1: USB-C OLED Eyes
 
 > **Sponsored by JLCPCB** — From DIY Electronics Projects to Production-Ready PCB Layout.
 
@@ -18,6 +18,23 @@ production at JLCPCB.
 [Get free quote→](https://design.jlcpcb.com/quote?from=Tinkrwave_quote)
 
 [Get $105 coupon→](https://jlcpcb.com/promotion/1776849103?from=Tinkrwave105)
+
+Direct USB Type-C power, reactive blinking eyes, long-press sleep mode (`zZz`), and MPU6050 shake detection on the ESP32-C3 SuperMini.
+
+## Hardware & Wiring Gallery
+
+| Build Photo | Circuit Diagram |
+| :---: | :---: |
+| <img src="../assets/tuku1.jpeg" alt="Tuku Part 1 Build Photo" width="420"/> | <img src="../assets/part1-circuit.jpeg" alt="Tuku Part 1 Circuit Diagram" width="420"/> |
+
+## Pinout (Part 1)
+
+| Component | ESP32-C3 Pin | Notes |
+| :--- | :--- | :--- |
+| SSD1306 OLED (128x64 I2C) | SDA: GPIO 4, SCL: GPIO 5 | Shared I2C bus, 3V3 VCC |
+| MPU6050 IMU | SDA: GPIO 4, SCL: GPIO 5 | Shared I2C bus, 3V3 VCC |
+| Fidget Switch (Clicky) | GPIO 20 | Active-low with internal pull-up to GND |
+| Switch LED (Transparent) | GPIO 10 | Check resistor/drive limits before soldering |
 
 This is the minimal Part 1 firmware for the 2-part video:
 - Power the ESP32-C3 SuperMini directly over USB Type-C from your PC.
