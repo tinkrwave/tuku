@@ -31,7 +31,7 @@ Battery-powered **Tuku** build using a TP4056 charger, 3.7V 80mAh LiPo battery, 
 
 | Main Full Circuit Diagram | Speaker Amplifier Circuit |
 | :---: | :---: |
-| <img src="../assets/part2-circuit-main.jpeg" alt="Tuku Part 2 Full Circuit Diagram" width="420"/> | <img src="../assets/speaker-circuit.jpeg" alt="Tuku Part 2 Speaker Transistor Amplifier" width="420"/> |
+| <img src="../assets/part-2-circuit-main.jpeg" alt="Tuku Part 2 Full Circuit Diagram" width="420"/> | <img src="../assets/speaker-circuit.jpeg" alt="Tuku Part 2 Speaker Transistor Amplifier" width="420"/> |
 
 ## Pinout & Power Notes
 
