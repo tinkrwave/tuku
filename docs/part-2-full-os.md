@@ -25,7 +25,7 @@ Battery-powered **Tuku** build using a TP4056 charger, 3.7V 80mAh LiPo battery, 
 
 | Mouse-Wheel Rotary Encoder | Build Photo 2 | Build Photo 3 |
 | :---: | :---: | :---: |
-| <img src="../assets/encoder.jpeg" alt="DIY Rotary Encoder from Mouse Wheel" width="260"/> | <img src="../assets/tuku-encoder.jpg" alt="Encoder build" width="260"/> | <img src="../assets/tuku-eyes.jpg" alt="Tuku Part 2 Build View 3" width="260"/> |
+| <img src="../assets/encoder.jpeg" alt="DIY Rotary Encoder from Mouse Wheel" width="260"/> | <img src="../assets/tuku-encoder.jpeg" alt="Encoder build" width="260"/> | <img src="../assets/tuku-eyes.jpeg" alt="Tuku Part 2 Build View 3" width="260"/> |
 
 ## Circuit Diagrams
 
