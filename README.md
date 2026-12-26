@@ -20,6 +20,9 @@ production at JLCPCB.
 [Get $105 coupon→](https://jlcpcb.com/promotion/1776849103?from=Tinkrwave105)
 
 An open-source, modular virtual desktop companion OS built in **Arduino C++** for the **ESP32-C3 SuperMini** and **dual-color (Yellow/Blue) 0.96" SSD1306 OLED** displays.
+| Concept Build | Original Build View |
+| :---: | :---: |
+| <img src="assets/tuku-concept.jpeg" alt="Tuku Part 2 Build View 2" width="390"/> | <img src="assets/tuku-eyes.jpeg" alt="Tuku Part 2 Build View 3" width="390"/> |
 
 ## Two-Part Video & Code Series
 - **Part 1 — USB-C Eyes (`firmware/part1_eyes/`):** Direct USB Type-C power from PC, automatic blinking, manual blink on short click, long-press to sleep (`zZz`), and MPU6050 shake detection for shocked eyes.
@@ -41,23 +44,23 @@ An open-source, modular virtual desktop companion OS built in **Arduino C++** fo
 
 ## Repository Layout
 ```text
-DeskBuddyOS/
-├── README.md
-├── LICENSE
-├── .gitignore
+tuku/
+├── assets/
+│   ├── encoder.jpeg
+│   ├── part-2-circuit-main.jpeg
+│   ├── part1-circuit.jpeg
+│   ├── speaker-circuit.jpeg
+│   ├── tuku-concept.jpeg
+│   ├── tuku-eyes.jpeg
+│   ├── tuku-side.jpeg
+│   ├── tuku-sleep.jpeg
+│   ├── tuku-encoder.jpeg
+│   └── tuku1.jpeg
 ├── docs/
 │   ├── part-1-usb-c-eyes.md
 │   └── part-2-full-os.md
-└── firmware/
-    ├── part1_eyes/
-    │   ├── part1_eyes.ino
-    │   ├── Part1_Config.h
-    │   └── FaceEngine.h
-    └── part2_full/
-        ├── DeskBuddyOS.ino
-        ├── Config.h
-        ├── Hardware.h
-        ├── FaceEngine.h
-        ├── DoomSprites.h
-        └── Apps.h
+├── firmware/
+│   ├── part1_eyes/
+│   └── part2_full/
+└── README.md
 ```
