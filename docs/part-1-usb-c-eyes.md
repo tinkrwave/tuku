@@ -23,9 +23,17 @@ Direct USB Type-C power, reactive blinking eyes, long-press sleep mode (`zZz`), 
 
 ## Hardware & Wiring Gallery
 
-| Build Photo | Circuit Diagram |
-| :---: | :---: |
-| <img src="../assets/tuku1.jpeg" alt="Tuku Part 1 Build Photo" width="420"/> | <img src="../assets/part1-circuit.jpeg" alt="Tuku Part 1 Circuit Diagram" width="420"/> |
+## Build Photos & Circuit Diagram
+
+| Photo 1 | Photo 2 | Photo 3 |
+| :---: | :---: | :---: |
+| <img src="../assets/tuku1.jpeg" alt="Tuku Part 1 Build View 1" width="260"/> | <img src="../assets/tuku-side.jpeg" alt="Tuku Part 1 Build View 2" width="260"/> | <img src="../assets/tuku-sleep.jpeg" alt="Tuku Part 1 Build View 3" width="260"/> |
+
+<div align="center">
+  <img src="../assets/part1-circuit.jpeg" alt="Tuku Part 1 Circuit Diagram" width="780"/>
+  <br/>
+  <sub><sub><b>Circuit Diagram:</b> ESP32-C3 SuperMini wired to SSD1306 OLED, MPU6050, and transparent LED fidget switch.</sub></sub>
+</div>
 
 ## Pinout (Part 1)
 
