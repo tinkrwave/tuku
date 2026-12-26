@@ -19,6 +19,31 @@ production at JLCPCB.
 
 [Get $105 coupon→](https://jlcpcb.com/promotion/1776849103?from=Tinkrwave105)
 
+Battery-powered **Tuku** build using a TP4056 charger, 3.7V 80mAh LiPo battery, DIY mouse-wheel rotary encoder, mini push button, status LED, shared I2C OLED/IMU, and a salvaged phone speaker driven by a transistor amplifier.
+
+## Hardware Photos
+
+| Mouse-Wheel Rotary Encoder | Build Photo 2 | Build Photo 3 |
+| :---: | :---: | :---: |
+| <img src="../assets/encoder.jpeg" alt="DIY Rotary Encoder from Mouse Wheel" width="260"/> | <img src="../assets/tuku-encoder.jpg" alt="Encoder build" width="260"/> | <img src="../assets/tuku-eyes.jpg" alt="Tuku Part 2 Build View 3" width="260"/> |
+
+## Circuit Diagrams
+
+| Main Full Circuit Diagram | Speaker Amplifier Circuit |
+| :---: | :---: |
+| <img src="../assets/part2-circuit-main.jpeg" alt="Tuku Part 2 Full Circuit Diagram" width="420"/> | <img src="../assets/speaker-circuit.jpeg" alt="Tuku Part 2 Speaker Transistor Amplifier" width="420"/> |
+
+## Pinout & Power Notes
+
+| Subsystem | Connection | Notes |
+| :--- | :--- | :--- |
+| Power | TP4056 → 3.7V 80mAh LiPo → Power Switch | Verify battery protection cutoff & load current |
+| SSD1306 OLED & MPU6050 | SDA: GPIO 4, SCL: GPIO 5 | Shared I2C bus |
+| Mouse-Wheel Rotary Encoder | A: GPIO 0, B: GPIO 3, GND | Quadrature menu navigation |
+| Mini Push Button | GPIO 20 to GND | Short press / long press |
+| Status LED | GPIO 10 (with resistor) | Visual feedback |
+| Modified Phone Speaker | GPIO 2 → NPN Transistor Amp | Common GND across MCU, amp, and battery |
+
 This is the full Part 2 firmware building on Part 1:
 - Rotary encoder menu (`GPIO 0`, `GPIO 3`) + push button (`GPIO 20`).
 - `Mini DOOM` with compact glyph splash screen, wireframe walls, radar minimap, and masked sprites.
